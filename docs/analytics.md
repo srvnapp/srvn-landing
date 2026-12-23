@@ -4,7 +4,7 @@
 
 The root layout includes Vercel Web Analytics through a small client component.
 It loads after hydration on the public home, demo, privacy, support, terms, and
-waitlist pages. Shared-link and unknown paths are excluded, and the event filter
+waitlist pages, including their French versions. Shared-link and unknown paths are excluded, and the event filter
 continues to reject them if a visitor navigates there after loading analytics on
 a public page. Recorded page URLs omit query strings and fragments. No custom
 events, form contents, or shared-content identifiers are sent.

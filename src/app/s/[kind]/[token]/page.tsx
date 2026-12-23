@@ -2,21 +2,18 @@ import type { Metadata, ResolvingMetadata } from "next";
 import { notFound } from "next/navigation";
 import { parseShareDestination } from "@/lib/sharing";
 import { getSharingConfig } from "@/lib/sharing-config";
+import { LOCALE_INFO } from "@/i18n/locales";
+import { sharingCopy } from "@/i18n/sharing";
 import SharePage from "../../SharePage";
+import { getShareLocale } from "../../locale";
 
 type Props = {
   params: Promise<{ kind: string; token: string }>;
+  searchParams: Promise<{ lang?: string | string[] }>;
 };
 
-const previewTitles = {
-  profile: "View this profile on SRVN",
-  review: "Read this review on SRVN",
-  restaurant: "Explore this restaurant on SRVN",
-  dish: "Check out this dish on SRVN",
-} as const;
-
 export async function generateMetadata(
-  { params }: Props,
+  { params, searchParams }: Props,
   parent: ResolvingMetadata,
 ): Promise<Metadata> {
   const { kind, token } = await params;
@@ -24,18 +21,22 @@ export async function generateMetadata(
   if (!destination) notFound();
 
   // Keep previews generic, including for unknown or expired tokens. Never resolve content here.
+  const locale = await getShareLocale((await searchParams).lang);
+  const { previewTitles, metaDescription: description } = sharingCopy[locale];
   const title = previewTitles[destination.kind];
   const inherited = await parent;
   return {
     title,
-    openGraph: { ...inherited.openGraph, title },
-    twitter: { ...inherited.twitter, title },
+    description,
+    openGraph: { ...inherited.openGraph, title, description, locale: LOCALE_INFO[locale].openGraph },
+    twitter: { ...inherited.twitter, title, description },
   };
 }
 
-export default async function SharedLinkPage({ params }: Props) {
+export default async function SharedLinkPage({ params, searchParams }: Props) {
   const { kind, token } = await params;
   const destination = parseShareDestination(kind, token);
   if (!destination) notFound();
-  return <SharePage destination={destination} config={getSharingConfig()} />;
+  const locale = await getShareLocale((await searchParams).lang);
+  return <SharePage destination={destination} config={getSharingConfig()} locale={locale} />;
 }

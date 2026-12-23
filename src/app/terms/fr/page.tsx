@@ -13,10 +13,10 @@ export default function TermsFr() {
   return (
     <div className="container" lang="fr-CA">
       <nav>
-        <Link className="nav-logo" href="/">
+        <Link className="nav-logo" href="/fr">
           SRVN
         </Link>
-        <Link className="back-link" href="/">
+        <Link className="back-link" href="/fr">
           ← Retour
         </Link>
       </nav>
@@ -30,7 +30,7 @@ export default function TermsFr() {
         </header>
 
         <section className="legal-intro">
-          <p>Bienvenue sur SRVN, également appelé Srvnapp. Les présentes Conditions d’utilisation (les « Conditions ») régissent votre accès à l’application mobile SRVN, au site <Link href="/">srvnapp.com</Link> ainsi qu’aux contenus et services connexes (ensemble, les « Services »). Les Services sont fournis par SRVN Digital Inc., société constituée sous le régime fédéral canadien (« SRVN », « nous », « notre » ou « nos »).</p>
+          <p>Bienvenue sur SRVN, également appelé Srvnapp. Les présentes Conditions d’utilisation (les « Conditions ») régissent votre accès à l’application mobile SRVN, au site <Link href="/fr">srvnapp.com</Link> ainsi qu’aux contenus et services connexes (ensemble, les « Services »). Les Services sont fournis par SRVN Digital Inc., société constituée sous le régime fédéral canadien (« SRVN », « nous », « notre » ou « nos »).</p>
           <p>Veuillez lire attentivement ces Conditions. En créant un compte, en acceptant les Conditions dans l’application ou en utilisant une fonction nécessitant un compte, vous acceptez d’être lié par elles. Si vous ne les acceptez pas, ne créez pas de compte et n’utilisez pas ces fonctions. Les présentes Conditions s’appliquent conjointement avec notre <Link href="/privacy/fr">Politique de confidentialité</Link>.</p>
         </section>
 
@@ -95,7 +95,7 @@ export default function TermsFr() {
           <h2>Signalements et modération</h2>
           <p>Vous pouvez signaler les avis ou commentaires que vous estimez contraires à nos règles. Lorsqu’un signalement est accepté par le système, le contenu visé est immédiatement masqué au public tant que le dossier de signalement demeure ouvert. Cette mesure provisoire ne signifie pas qu’une infraction aux règles a été établie.</p>
           <p>Un modérateur examine le signalement et peut rétablir le contenu, le supprimer, en limiter la visibilité ou prendre une mesure appropriée à l’égard d’un compte. Nous pouvons examiner les abus du système, dont les signalements malveillants ou coordonnés. Les décisions tiennent compte du contexte, de la sécurité, de la loi applicable, des manquements répétés et des autres facteurs pertinents. Nous pouvons retirer un contenu illégal ou dangereux même sans signalement préalable.</p>
-          <p>Pour contester une décision, signaler un contenu ou déposer une plainte, utilisez <Link href="/support">srvnapp.com/support</Link> ou écrivez à <a href="mailto:support@srvnapp.com">support@srvnapp.com</a>. Un signalement ne garantit ni un résultat particulier ni un délai de traitement précis. Lorsque cela est possible et approprié, nous pouvons informer les utilisateurs concernés des décisions importantes de modération.</p>
+          <p>Pour contester une décision, signaler un contenu ou déposer une plainte, utilisez <Link href="/support/fr">srvnapp.com/support</Link> ou écrivez à <a href="mailto:support@srvnapp.com">support@srvnapp.com</a>. Un signalement ne garantit ni un résultat particulier ni un délai de traitement précis. Lorsque cela est possible et approprié, nous pouvons informer les utilisateurs concernés des décisions importantes de modération.</p>
         </section>
 
         <section>
@@ -178,7 +178,7 @@ export default function TermsFr() {
             Toronto (Ontario) M5V 0W2<br />
             Canada<br />
             Courriel : <a href="mailto:support@srvnapp.com">support@srvnapp.com</a><br />
-            Soutien et plaintes : <Link href="/support">https://srvnapp.com/support</Link>
+            Soutien et plaintes : <Link href="/support/fr">https://srvnapp.com/support</Link>
           </p>
         </section>
       </article>
@@ -186,7 +186,7 @@ export default function TermsFr() {
       <footer>
         &copy; 2026 SRVN Digital Inc. &nbsp;&middot;&nbsp;
         <Link href="/privacy/fr">Politique de confidentialité</Link> &nbsp;&middot;&nbsp;
-        <Link href="/support">Soutien</Link>
+        <Link href="/support/fr">Soutien</Link>
       </footer>
     </div>
   );

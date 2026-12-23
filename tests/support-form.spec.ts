@@ -119,5 +119,5 @@ test("the old contact URL and footer lead to support", async ({ page, request })
   expect(response.status()).toBe(308);
   expect(response.headers().location).toBe("/support");
   await page.goto("/");
-  await expect(page.getByRole("link", { name: "Contact", exact: true })).toHaveAttribute("href", "/support");
+  await expect(page.getByRole("navigation", { name: "Footer" }).getByRole("link", { name: "Contact", exact: true })).toHaveAttribute("href", "/support");
 });
