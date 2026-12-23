@@ -1,5 +1,6 @@
 import { InvalidSharePage } from "./SharePage";
+import { getShareLocale } from "./locale";
 
-export default function InvalidSharingLink() {
-  return <InvalidSharePage />;
+export default async function InvalidSharingLink() {
+  return <InvalidSharePage locale={await getShareLocale()} />;
 }

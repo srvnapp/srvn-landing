@@ -13,10 +13,10 @@ export default function PrivacyFr() {
   return (
     <div className="container" lang="fr-CA">
       <nav>
-        <Link className="nav-logo" href="/">
+        <Link className="nav-logo" href="/fr">
           SRVN
         </Link>
-        <Link className="back-link" href="/">
+        <Link className="back-link" href="/fr">
           ← Retour
         </Link>
       </nav>
@@ -30,14 +30,14 @@ export default function PrivacyFr() {
         </header>
 
         <section className="legal-intro">
-          <p>SRVN (également appelé « Srvnapp », « nous », « notre » ou « nos ») est un service de découverte de restaurants et d’expériences culinaires exploité par SRVN Digital Inc. La présente politique décrit la façon dont nous recueillons, utilisons, communiquons, conservons et protégeons les renseignements personnels lorsque vous utilisez l’application mobile SRVN, notre site <Link href="/">srvnapp.com</Link>, notre service de soutien et les fonctionnalités connexes (ensemble, les « Services »).</p>
+          <p>SRVN (également appelé « Srvnapp », « nous », « notre » ou « nos ») est un service de découverte de restaurants et d’expériences culinaires exploité par SRVN Digital Inc. La présente politique décrit la façon dont nous recueillons, utilisons, communiquons, conservons et protégeons les renseignements personnels lorsque vous utilisez l’application mobile SRVN, notre site <Link href="/fr">srvnapp.com</Link>, notre service de soutien et les fonctionnalités connexes (ensemble, les « Services »).</p>
           <p>L’essentiel : SRVN est réservé aux personnes âgées d’au moins 18 ans. Les profils et les avis font partie d’une communauté sociale et sont visibles par d’autres utilisateurs. Vous choisissez d’ajouter ou non des identifiants de réseaux sociaux et d’autoriser ou non l’accès à la localisation de votre appareil. Notre infrastructure principale et notre base de données sont hébergées aux États-Unis. Lorsque vous supprimez votre compte, les renseignements liés au compte sont retirés des systèmes actifs, mais les noms de plats et les photographies de plats peuvent rester disponibles comme contenu autonome de référence sur les restaurants. Les modalités sont expliquées ci-dessous.</p>
         </section>
 
         <section>
           <h2>Responsable des renseignements personnels</h2>
           <p>SRVN Digital Inc. est responsable des renseignements personnels traités dans le cadre des Services. Il s’agit d’une société constituée sous le régime fédéral canadien, dont le siège social est situé au 108 Peter St, bureau 1020, Toronto (Ontario) M5V 0W2, Canada.</p>
-          <p>Pour toute question, demande ou plainte concernant la confidentialité, écrivez à <a href="mailto:support@srvnapp.com">support@srvnapp.com</a> ou utilisez notre <Link href="/support">formulaire de soutien</Link>. Les demandes relatives aux renseignements personnels reçues par ces moyens sont acheminées à SRVN pour traitement.</p>
+          <p>Pour toute question, demande ou plainte concernant la confidentialité, écrivez à <a href="mailto:support@srvnapp.com">support@srvnapp.com</a> ou utilisez notre <Link href="/support/fr">formulaire de soutien</Link>. Les demandes relatives aux renseignements personnels reçues par ces moyens sont acheminées à SRVN pour traitement.</p>
         </section>
 
         <section>
@@ -143,7 +143,7 @@ export default function PrivacyFr() {
             <li>De contester certaines décisions automatisées ou d’obtenir des explications dans les cas prévus par la loi.</li>
             <li>De déposer une plainte auprès d’une autorité compétente.</li>
           </ul>
-          <p>Vous pouvez modifier certains renseignements de profil, gérer les autorisations et notifications, supprimer vos propres avis et commentaires, bloquer des utilisateurs et demander la suppression du compte à l’aide des contrôles offerts. Si un droit ne peut être exercé directement dans l’application, communiquez avec <a href="mailto:support@srvnapp.com">support@srvnapp.com</a> ou utilisez <Link href="/support">srvnapp.com/support</Link>.</p>
+          <p>Vous pouvez modifier certains renseignements de profil, gérer les autorisations et notifications, supprimer vos propres avis et commentaires, bloquer des utilisateurs et demander la suppression du compte à l’aide des contrôles offerts. Si un droit ne peut être exercé directement dans l’application, communiquez avec <a href="mailto:support@srvnapp.com">support@srvnapp.com</a> ou utilisez <Link href="/support/fr">srvnapp.com/support</Link>.</p>
           <p>Pour protéger vos renseignements, nous pouvons vérifier votre identité avant de communiquer, modifier ou supprimer des données. Nous répondons conformément aux délais et exigences de la loi applicable et expliquons, le cas échéant, toute exception légale.</p>
         </section>
 
@@ -184,7 +184,7 @@ export default function PrivacyFr() {
             Toronto (Ontario) M5V 0W2<br />
             Canada<br />
             Courriel : <a href="mailto:support@srvnapp.com">support@srvnapp.com</a><br />
-            Soutien et demandes de confidentialité : <Link href="/support">https://srvnapp.com/support</Link>
+            Soutien et demandes de confidentialité : <Link href="/support/fr">https://srvnapp.com/support</Link>
           </p>
         </section>
       </article>
@@ -192,7 +192,7 @@ export default function PrivacyFr() {
       <footer>
         &copy; 2026 SRVN Digital Inc. &nbsp;&middot;&nbsp;
         <Link href="/terms/fr">Conditions d’utilisation</Link> &nbsp;&middot;&nbsp;
-        <Link href="/support">Soutien</Link>
+        <Link href="/support/fr">Soutien</Link>
       </footer>
     </div>
   );

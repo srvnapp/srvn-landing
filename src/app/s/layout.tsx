@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { sharingCopy } from "@/i18n/sharing";
 import { getSharingConfig } from "@/lib/sharing-config";
+import { getShareLocale } from "./locale";
 
 export const dynamic = "force-dynamic";
 
 /** Every preview is generic: no token resolution or content is needed on the website. */
-export function generateMetadata(): Metadata {
+export async function generateMetadata(): Promise<Metadata> {
   const { origin } = getSharingConfig();
-  const title = "Someone shared something with you — SRVN";
-  const description = "Open SRVN and sign in or create an account to view what was shared. After installing, return to the original message and tap the same link again.";
+  const { metaTitle: title, metaDescription: description } = sharingCopy[await getShareLocale()];
   return {
     metadataBase: new URL(origin),
     title,

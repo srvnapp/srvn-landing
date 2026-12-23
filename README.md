@@ -22,12 +22,16 @@ npm test
 npm audit --omit=dev
 ```
 
+On Windows, run `.\test.ps1` instead of `npm test`. Both build the site first. Add Playwright arguments to run fewer tests, such as `.\test.ps1 tests/french.spec.ts`.
+
 `npm test` builds the production bundle with a local fixture API URL and runs the configuration and browser tests. Support API requests are intercepted by the browser tests; no support emails are sent.
 
 The `/support` form posts directly to `${NEXT_PUBLIC_API_BASE_URL}/support`. Set `NEXT_PUBLIC_API_BASE_URL=https://api.srvnapp.com` in Vercel before building for production. The backend must allow the website origin through CORS. The form accepts required first name, last name, email, a subject selected from a dropdown, and message, plus an optional username. The selected topic is sent as the existing `subject` string; no additional backend fields are required. `/contact` redirects to `/support`.
 
 ## Feature documentation
 
+- [Languages](docs/languages.md): English and French pages, how the language is chosen, and adding another one.
+- [Store listings](docs/store-listings.md): App Store and Google Play text in English and French.
 - [Sharing](docs/sharing.md): landing behavior, environment variables, store availability, Apple/Android associations, and device verification.
 - [Web Analytics](docs/analytics.md): Vercel setup, excluded routes, URL filtering, and validation.
 

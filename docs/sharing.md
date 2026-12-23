@@ -19,6 +19,8 @@ The page explains that sign-in or sign-up is required. It offers an explicit **O
 
 Share pages have generic metadata and imagery, `noindex`/no-follow directives, `no-referrer`, and dynamic responses with no-store caching. They contain no content preview or content resolver request. Repeated visits do not consume or refresh a token. Authentication, token expiry, and the final content destination belong to the backend/native app.
 
+The page and its preview text are in the browser's language, French or English. See [Languages](languages.md).
+
 ### Messaging previews
 
 Page, Open Graph, and Twitter titles identify the sharing type:

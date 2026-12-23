@@ -4,9 +4,11 @@ import type { BeforeSendEvent } from "@vercel/analytics/next";
 const PUBLIC_PAGES = new Set([
   "/",
   "/demo",
+  "/fr",
   "/privacy",
   "/privacy/fr",
   "/support",
+  "/support/fr",
   "/terms",
   "/terms/fr",
   "/waitlist",
