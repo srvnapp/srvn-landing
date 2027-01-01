@@ -6,10 +6,12 @@ type HomeCopy = {
   metaDescription: string;
   homeLabel: string;
   heading: ReactNode;
-  status: string;
+  intro: string;
   description: string;
-  galleryLabel: string;
-  previews: { image: string; title: string; alt: string }[];
+  apple: string;
+  google: string;
+  prompt: string;
+  preview: string;
   tagline: string;
   footerLabel: string;
   terms: string;
@@ -20,18 +22,15 @@ type HomeCopy = {
 export const homeCopy: Record<Locale, HomeCopy> = {
   en: {
     metaTitle: "SRVN — Find your next great meal",
-    metaDescription: "Explore nearby restaurants, discover dishes, and share what’s worth trying. Coming soon.",
+    metaDescription: "Find restaurants that fit your plans. Download SRVN for iPhone or Android.",
     homeLabel: "SRVN home",
-    heading: <>Find your next <em>great meal.</em></>,
-    status: "Coming soon",
-    description: "Explore nearby restaurants, discover dishes, and share what’s worth trying.",
-    galleryLabel: "Explore SRVN",
-    previews: [
-      { image: "mood", title: "AI Discovery", alt: "SRVN search with cuisine, vibe, occasion, and price options" },
-      { image: "nearby", title: "Explore nearby", alt: "Nearby restaurants in Toronto with save controls" },
-      { image: "dishes", title: "Discover the dishes", alt: "Restaurant details with top dishes, photos, and reviews" },
-      { image: "feed", title: "Share your finds", alt: "SRVN food feed showing a lasagna review" },
-    ],
+    heading: <>Where to, <em>tonight?</em></>,
+    intro: "Tell SRVN what you’re craving.",
+    description: "Find restaurants that fit your plans.",
+    apple: "Download on the App Store",
+    google: "Get it on Google Play",
+    prompt: "Find me sushi near the waterfront.",
+    preview: "A search for sushi near the waterfront shows Miku Toronto on the map with an illustrative star rating.",
     tagline: "Good food starts with you.",
     footerLabel: "Footer",
     terms: "Terms of Use",
@@ -40,19 +39,15 @@ export const homeCopy: Record<Locale, HomeCopy> = {
   },
   fr: {
     metaTitle: "SRVN — Trouvez votre prochain coup de cœur",
-    metaDescription: "Explorez les restaurants près de vous, découvrez des plats et partagez ce qui vaut le détour. Bientôt disponible.",
+    metaDescription: "Trouvez un restaurant qui convient à vos plans. Téléchargez SRVN sur iPhone ou Android.",
     homeLabel: "Accueil de SRVN",
-    heading: <>Trouvez votre prochain <em>coup de cœur.</em></>,
-    status: "Bientôt disponible",
-    description: "Explorez les restaurants près de vous, découvrez des plats et partagez ce qui vaut le détour.",
-    galleryLabel: "Découvrir SRVN",
-    // The screenshots are still in English. Swap in French ones once the app has French screens.
-    previews: [
-      { image: "mood", title: "Découverte par IA", alt: "Recherche SRVN avec des options de cuisine, d’ambiance, d’occasion et de prix" },
-      { image: "nearby", title: "Explorez les environs", alt: "Restaurants à proximité à Toronto, avec un bouton pour les enregistrer" },
-      { image: "dishes", title: "Découvrez les plats", alt: "Fiche d’un restaurant avec ses meilleurs plats, des photos et des avis" },
-      { image: "feed", title: "Partagez vos trouvailles", alt: "Fil SRVN montrant un avis sur une lasagne" },
-    ],
+    heading: <>On va où <em>ce soir ?</em></>,
+    intro: "Dites à SRVN ce qui vous fait envie.",
+    description: "Trouvez un resto qui convient à vos plans.",
+    apple: "Télécharger dans l’App Store",
+    google: "Disponible sur Google Play",
+    prompt: "Des sushis au bord du lac à Toronto.",
+    preview: "Une recherche de sushis au bord du lac affiche Miku Toronto sur la carte avec une note fictive.",
     tagline: "La bonne bouffe commence par vous.",
     footerLabel: "Pied de page",
     terms: "Conditions d’utilisation",

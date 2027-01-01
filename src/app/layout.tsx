@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://srvnapp.com"),
   title: "SRVN — Find your next great meal",
   description:
-    "Explore nearby restaurants, discover dishes, and share what’s worth trying. Coming soon.",
+    "Find restaurants that fit your plans. Download SRVN for iPhone or Android.",
   openGraph: {
     title: "SRVN — Find your next great meal",
     description:
-      "Explore nearby restaurants, discover dishes, and share what’s worth trying. Coming soon.",
+      "Find restaurants that fit your plans. Download SRVN for iPhone or Android.",
     type: "website",
   },
 };
