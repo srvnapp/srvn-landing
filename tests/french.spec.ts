@@ -16,7 +16,7 @@ for (const [header, locale] of [
 }
 
 for (const [path, french, frenchTitle] of [
-  ["/", "/fr", "SRVN — Trouvez votre prochain coup de cœur"],
+  ["/", "/fr", "SRVN — Vos restos, vos souvenirs, au même endroit."],
   ["/support", "/support/fr", "Soutien — SRVN"],
 ]) {
   test(`${path} and ${french} link to each other and declare both languages`, async ({ page, request }) => {
